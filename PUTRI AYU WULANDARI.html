@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daur Ulang Barang Bekas: Langkah Menuju Lingkungan Sehat</title>
+  <style>
+    body {
+      background: linear-gradient(45deg, #bfaea2, #dfd383);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0 20px;
+      color: #2a6b3b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(to right, #3a9d23, #7ec850);
+      width: 100%;
+      padding: 25px 0;
+      text-align: center;
+      font-size: 2em;
+      font-weight: 700;
+      color: khaki;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 0 0 15px 15px;
+      margin-bottom: 30px;
+    }
+
+    main {
+      max-width: 700px;
+      background: whitesmoke;
+      padding: 90px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(42,107,59,0.2);
+    }
+
+    h2 {
+      color: #205922;
+      margin-top: 0;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1.1em;
+      margin-bottom: 20px;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 25px;
+    }
+
+    button {
+      background-color: #3a9d23;
+      color: rgb(222, 220, 212);
+      border: none;
+      padding: 14px 26px;
+      font-size: 1.1em;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      display: block;
+      margin: 0 auto 20px auto;
+    }
+
+    button:hover {
+      background-color: #2e7d1f;
+    }
+
+    #tips, #edukasi {
+      display: none;
+      background-color: #f0f9f2;
+      border-left: 5px solid #3a9d23;
+      padding: 20px;
+      color: #205922;
+      box-shadow: inset 0 0 10px #2e7d1f;
+      font-size: 1.05em;
+      border-radius: 12px;
+      margin-bottom: 25px;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    }
+
+    .image-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .image-gallery img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .kalkulator {
+      background-color: #eaf4e2;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(42, 107, 59, 0.15);
+      margin-bottom: 30px;
+    }
+
+    .kalkulator label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .kalkulator input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    .kalkulator button {
+      background-color: #3a9d23;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1em;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .kalkulator button:hover {
+      background-color: #2e7d1f;
+    }
+
+    .kalkulator #hasil {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #205922;
+    }
+  </style>
+</head>
+<body>
+  <header>Daur Ulang Barang Bekas: Langkah Menuju Lingkungan Sehat</header>
+  <main>
+    <h2>Mengapa Daur Ulang Barang Bekas Penting?</h2>
+    <p>
+      Daur ulang barang bekas membantu mengurangi limbah yang mencemari lingkungan, menghemat sumber daya alam, dan menurunkan emisi karbon. Dengan memanfaatkan kembali barang yang tidak terpakai, kita turut menjaga lingkungan agar tetap sehat dan lestari.
+    </p>
+
+    <h2>Manfaat Daur Ulang Barang Bekas</h2>
+    <ul>
+      <li>Mengurangi sampah yang dibuang ke tempat pembuangan akhir.</li>
+      <li>Meminimalkan penggunaan bahan baku baru dan energi.</li>
+      <li>Mendorong kreativitas dalam membuat barang baru dari barang bekas.</li>
+      <li>Mendukung pengurangan polusi dan pemanasan global.</li>
+    </ul>
+
+    <h2>Contoh Barang Bekas yang Daur Ulang</h2>
+    <div class="image-gallery">
+      <img src="https://temukanilmu.com/wp-content/uploads/2025/01/img2581_8.jpg" alt="Barang bekas didaur ulang" loading="lazy" />
+      <img src="https://tse1.mm.bing.net/th/id/OIP.Z5I9N-tB3rFnCudGB8PZVwHaEK?pid=Api&P=0&h=220" alt="Barang bekas didaur ulang" loading="lazy" />
+      <img src="http://grosirmesin.com/wp-content/uploads/2016/12/lampu-hias-botol-plastik.jpg" alt="Barang bekas didaur ulang" loading="lazy" />
+      <img src="https://i.ytimg.com/vi/oAxAaNZm5ao/maxresdefault.jpg" alt="Barang bekas didaur ulang" loading="lazy" />
+      <img src="https://i.ytimg.com/vi/dA9XRUFdKwg/maxresdefault.jpg" alt="Barang bekas didaur ulang" loading="lazy" />
+      <img src="https://i.ytimg.com/vi/HUEG5UR8aBM/maxresdefault.jpg" alt="Barang bekas didaur ulang" loading="lazy" />
+    </div>
+
+    <h2>Hitung Harga Barang Bekas per Kilo</h2>
+    <div class="kalkulator">
+      <label for="berat">Berat barang (kg):</label>
+      <input type="number" id="berat" placeholder="....?" step="0.1" min="0" />
+
+      <label for="harga">Harga per kilo (Rp):</label>
+      <input type="number" id="harga" placeholder="....?" min="0" />
+
+      <button onclick="hitungTotal()">Hitung Total Harga</button>
+      <p id="hasil"></p>
+    </div>
+
+    <!-- TOMBOL & KONTEN TIPS -->
+    <button id="showTipsBtn">Lihat Cara Daur Ulang Barang Bekas</button>
+    <div id="tips">
+      <h3>Tips dan Cara Daur Ulang Barang Bekas</h3>
+      <ol>
+        <li>Pisahkan barang bekas berdasarkan jenisnya (plastik, kaca, kertas, logam).</li>
+        <li>Bersihkan barang bekas agar tidak menimbulkan bau atau hama.</li>
+        <li>Manfaatkan barang bekas untuk kerajinan tangan atau dekorasi rumah.</li>
+        <li>Gunakan kembali barang bekas untuk fungsi lain, misalnya pot tanaman dari botol plastik.</li>
+        <li>Serahkan barang bekas yang tidak terpakai ke bank sampah atau pusat daur ulang.</li>
+      </ol>
+    </div>
+
+    <!-- TOMBOL & KONTEN EDUKASI -->
+    <button id="showEdukasiBtn">Tampilkan Edukasi Lingkungan</button>
+    <div id="edukasi">
+      <h3>Edukasi Penting Tentang Daur Ulang</h3>
+      <p>
+        Tahukah kamu bahwa hanya sekitar 9% dari semua plastik yang pernah diproduksi telah berhasil didaur ulang?  
+        Sebagian besar berakhir di tempat pembuangan akhir, sungai, dan laut.
+      </p>
+      <p>
+        Daur ulang bukan hanya tentang membuang barang dengan benar, tetapi juga tentang:
+        <ul>
+                    <li>Memilih produk yang ramah lingkungan dan dapat digunakan kembali</li>
+          <li>Menghindari barang sekali pakai (seperti plastik kresek, sedotan plastik, dll)</li>
+          <li>Mengedukasi orang lain untuk lebih peduli pada pengelolaan sampah</li>
+        </ul>
+      </p>
+      <p>
+        Dengan membiasakan diri mendaur ulang dan menggunakan kembali barang bekas, kita sedang berkontribusi aktif dalam menjaga bumi agar tetap lestari untuk generasi mendatang.
+      </p>
+    </div>
+  </main>
+
+  <!-- JavaScript -->
+  <script>
+    // Toggle TIPS DAUR ULANG
+    const btn = document.getElementById('showTipsBtn');
+    const tips = document.getElementById('tips');
+
+    btn.addEventListener('click', () => {
+      if (tips.style.display === 'none' || tips.style.display === '') {
+        tips.style.display = 'block';
+        btn.textContent = 'Sembunyikan Cara Daur Ulang';
+      } else {
+        tips.style.display = 'none';
+        btn.textContent = 'Lihat Cara Daur Ulang Barang Bekas';
+      }
+    });
+
+    // Toggle EDUKASI
+    const edukasiBtn = document.getElementById('showEdukasiBtn');
+    const edukasi = document.getElementById('edukasi');
+
+    edukasiBtn.addEventListener('click', () => {
+      if (edukasi.style.display === 'none' || edukasi.style.display === '') {
+        edukasi.style.display = 'block';
+        edukasiBtn.textContent = 'Sembunyikan Edukasi Lingkungan';
+      } else {
+        edukasi.style.display = 'none';
+        edukasiBtn.textContent = 'Tampilkan Edukasi Lingkungan';
+      }
+    });
+
+    // Kalkulator harga barang bekas
+    function hitungTotal() {
+      const berat = parseFloat(document.getElementById('berat').value);
+      const harga = parseFloat(document.getElementById('harga').value);
+      const hasil = document.getElementById('hasil');
+
+      if (isNaN(berat) || isNaN(harga) || berat < 0 || harga < 0) {
+        hasil.textContent = "Silakan masukkan berat dan harga yang valid.";
+        return;
+      }
+
+      const total = berat * harga;
+      hasil.textContent = `Total harga: Rp ${total.toLocaleString('id-ID')}`;
+    }
+  </script>
+</body>
+</html>
+
